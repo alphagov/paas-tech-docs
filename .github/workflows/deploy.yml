@@ -32,7 +32,7 @@ jobs:
           node-version: "${{env.NODE_VERSION}}"
 
       - name: Setup Ruby
-        uses: ruby/setup-ruby@472790540115ce5bd69d399a020189a8c87d641f
+        uses: ruby/setup-ruby@efbf473cab83af4468e8606cc33eca9281bb213f
         with:
           bundler-cache: true
 
